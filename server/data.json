@@ -97,6 +97,14 @@
       "category": "jjj",
       "freeShipping": true,
       "id": "rqzCw4rGy2I"
+    },
+    {
+      "name": "mm",
+      "price": "2234",
+      "quantity": "24",
+      "category": "sdfs",
+      "freeShipping": true,
+      "id": "ObotUcl2DGw"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
